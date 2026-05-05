@@ -1,8 +1,4 @@
-Here is your updated GitHub README with the AVSAF Cloud Migration project replaced by the Huan Coffee project.
-
----
-
-# Hi there, I'm Satwinder Jeerh 👋
+# Hi there, I'm Satwinder Jeerh! 
 
 I am a 3rd-year IT student specializing in **Frontend Development** at Holy Angel University. I focus on building responsive, scalable full-stack applications with an emphasis on high-readability typography and specialized user interface (UI) designs. 
 
