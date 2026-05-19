@@ -2,9 +2,9 @@
 
 I am a 3rd-year IT student specializing in being a **Full-stack** Developer at Holy Angel University. I focus on building responsive, scalable full-stack applications with an emphasis on high-readability typography and specialized user interface (UI) designs. 
 
-## 🚀 Featured Projects
+## Featured Projects
 
-### 🚗 Car Rental System
+### Car Rental System
 A full-stack web application developed to handle real-time vehicle availability and automated booking logic.
 * **Key Features:**
     * Real-time vehicle filtering by type, price, and fuel.
@@ -16,7 +16,7 @@ A full-stack web application developed to handle real-time vehicle availability 
 * **Tech Stack:** HTML, CSS, JavaScript, NoSQL, MongoDB Atlas, TypeScript, Angular, Render, Netlify.
 * **Deployment:** Hosted on Netlify (frontend), Render (backend), MongoDB Atlas (database).
 
-### 🅿️ Smart Parking Reservation System
+### Smart Parking Reservation System
 An automated solution designed to optimize urban parking management and user convenience.
 * **Key Features:**
     * Real-time slot availability tracking and instant reservation.
@@ -28,7 +28,7 @@ An automated solution designed to optimize urban parking management and user con
     * Uses multi-hardened security using physical drive as a key to get inside the admin side. 
 * **Focus:** To purposely provide an easy way for drivers to park their vehicles on a designated place without having to go there physically. 
 
-### ☕ Huan Coffee
+### Huan Coffee
 A User-experience focus online coffee shop that is provided for Huan Coffee in Angeles Pampanga.
 * **Key Features:**
     * Relaxing User-interface that allow viewers to enjoy a peaceful time browsing through the list of products that the coffee shop offers. 
@@ -50,8 +50,8 @@ A User-experience focus online coffee shop that is provided for Huan Coffee in A
 
 ---
 
-## 📈 Current Focus
+## Current Focus
 * Enhancing my current skills as a developer before my On-The-Job Training starts.  
 
-## 🤝 Let's Connect
+## Let's Connect
 Feel free to reach out if you'd like to collaborate on web development projects or discuss frontend & backend architecture!
